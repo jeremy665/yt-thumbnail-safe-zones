@@ -1,0 +1,45 @@
+{
+  "name": "yt-thumbnail-safe-zones",
+  "version": "1.0.0",
+  "description": "Zero-dependency YouTube thumbnail geometry checker: validates 1280x720 16:9 ratios, computes bottom-right duration badge occlusion boxes, and checks text-box collisions.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "youtube",
+    "thumbnail",
+    "safe-zone",
+    "creator-tools",
+    "video",
+    "aspect-ratio",
+    "ui-geometry"
+  ],
+  "author": "Jeremy Adams <jeremy@theseoagent.ai>",
+  "license": "MIT",
+  "homepage": "https://youtubethumbnailtester.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremy665/yt-thumbnail-safe-zones.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/yt-thumbnail-safe-zones/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
